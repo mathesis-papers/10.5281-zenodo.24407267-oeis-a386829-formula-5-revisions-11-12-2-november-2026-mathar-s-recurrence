@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "mathar-a386829-recurrence-dfinite",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/mathar-a386829-recurrence-dfinite",
-  "site_url": "https://papers.trureturing.org/mathar-a386829-recurrence-dfinite/",
   "doi": "10.5281/zenodo.24407268",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/mathar-a386829-recurrence-dfinite",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/mathar-a386829-recurrence-dfinite/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "mathar-a386829-recurrence-dfinite"
 }
