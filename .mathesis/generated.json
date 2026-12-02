@@ -32,9 +32,9 @@
     "manuscript/verification.json": "42ff1f07e89601c2156f9089132524bd275b35159a8800c272f914931a632469",
     "manuscript/verify.py": "9de2bcf77dbb91afffb4b6f1f595bdf4f00a84e977cde112a5e480b6c721dc4c",
     "manuscript/verify_polynomials.py": "9c8b349e0cdffd1bea95f55178dd98b74a0f708734d9f27d424c5504b5c17157",
-    "paper.json": "573549797dbf648e07ead09396bea284835809d0c4dab5569082fbc36aff311b",
+    "paper.json": "4037cd4a8b6501332d68b72de40005700015cd4d889a07a6e90e61d9a056e94b",
     "paper.pdf": "b6477ca54ff08edd9b37932d560859af208b1423fbfcd0c32f94f289125dee11",
     "source.archive": "5d654c5b86d3dede1af12a5ec72165c99d33670f6a2ea83791c9002528dea0d3"
   },
-  "snapshot_identity": "54c8865c58c2c2b8895d936a4abbf516e757c42a4013ad5861746bc2254cd8e0"
+  "snapshot_identity": "31e5de7f06b251cb4a2549d1895d7d24fc533f09369b49b2813e667f911df31d"
 }
